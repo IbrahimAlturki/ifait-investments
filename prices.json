@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T13:53:11.547Z",
+  "updated": "2026-11-28T21:32:47.904Z",
   "note": "Public market prices only. No holdings or amounts.",
   "prices": {
-    "crypto:bitcoin": 58992,
-    "crypto:ethereum": 1637.37,
-    "crypto:tether": 0.99936,
+    "crypto:bitcoin": 59184,
+    "crypto:ethereum": 1640.38,
+    "crypto:tether": 0.999436,
     "us:SPUS": 54.63,
     "us:GLD": 334.4,
     "us:SPRE": 18.97,
