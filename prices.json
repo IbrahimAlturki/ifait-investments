@@ -1,10 +1,10 @@
 {
-  "updated": "2026-11-28T21:32:47.904Z",
+  "updated": "2026-11-29T02:49:14.506Z",
   "note": "Public market prices only. No holdings or amounts.",
   "prices": {
-    "crypto:bitcoin": 59184,
-    "crypto:ethereum": 1640.38,
-    "crypto:tether": 0.999436,
+    "crypto:bitcoin": 59284,
+    "crypto:ethereum": 1643.63,
+    "crypto:tether": 0.999366,
     "us:SPUS": 54.63,
     "us:GLD": 334.4,
     "us:SPRE": 18.97,
@@ -19,10 +19,10 @@
     "tadawul:4263": 163.6,
     "tadawul:ARC479": 9.26,
     "tadawul:ARC518": 9.25,
-    "tadawul:ARC601": 9.54,
-    "tadawul:ARC470": 13.86,
-    "tadawul:ARC509": 10.88,
-    "tadawul:ARC371": 21.67,
-    "tadawul:ARC510": 10.19
+    "tadawul:ARC601": 9.55,
+    "tadawul:ARC470": 13.8,
+    "tadawul:ARC509": 10.83,
+    "tadawul:ARC371": 21.57,
+    "tadawul:ARC510": 10.15
   }
 }
